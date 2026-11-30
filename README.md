@@ -206,7 +206,7 @@ my-app/
 ## Requirements
 
 - A [Runwork](https://www.runwork.ai) account
-- Node.js 18+ (only required when installing via npm)
+- Node.js 22.22 or newer (only required when installing via npm)
 
 Git is not required: the CLI installs its own under `~/.runwork/git` the first time a command needs it.
 
